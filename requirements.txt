@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+tqdm
+
+torch
+transformers
+accelerate
+
+shap
+plotly
+gradio
+
+fastapi
+uvicorn
+
